@@ -101,11 +101,15 @@ The colormap instances can be accessed with:
 
    cmaps = cmocean.cm.cmap_d;
 
-Print all of the available colormaps to text files with 256 rgb entries with:
+To write 256 RGB entries per colormap to text files in the current directory,
+pass the colormap objects and enable file output:
 
-``cmaps = cmocean.cm.cmap_d``
+.. code-block:: python
 
-``cmocean.tools.print_colormaps(cmaps)``
+   import cmocean
+
+   cmaps = cmocean.cm.cmap_d
+   cmocean.tools.print_colormaps(cmaps.values(), savefiles=True, returnrgb=False)
 
 Output a dictionary to define a colormap with:
 
