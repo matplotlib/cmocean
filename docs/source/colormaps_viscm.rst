@@ -7,6 +7,7 @@
    :include-source:
 
    import cmocean
+   import cmocean.plots
 
 
    for cmapname in cmocean.cm.cmapnames:

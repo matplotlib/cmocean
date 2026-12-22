@@ -24,6 +24,7 @@ Here is our gallery:
    :include-source:
 
    import cmocean
+   import cmocean.plots
    cmocean.plots.plot_gallery()
 
 These colormaps were chosen to be perceptually uniform and to reflect the data they are representing in terms of being sequential, divergent, or cyclic (phase colormap), and to be intuitive. For example, the *algae* colormap is  shades of green which could represent chlorophyll.
@@ -34,6 +35,7 @@ Here is the lightness of the colormaps:
    :include-source:
 
    import cmocean
+   import cmocean.plots
    cmocean.plots.plot_lightness()
 
 
@@ -45,6 +47,7 @@ Here are some properties from the *haline* colormap. We can see that the colorma
    :include-source:
 
    import cmocean
+   import cmocean.plots
    cmocean.plots.wrap_viscm(cmocean.cm.haline, saveplot=False)
 
 
@@ -64,7 +67,7 @@ If you want to be able to use the `plots` submodule, you can instead install wit
 
 ``pip install "cmocean[plots]"``
 
-which will also install ``viscm`` and ``colorspacious``.
+which will also install ``viscm`` and ``colorspacious``. Note that ``cmocean.plots`` is not imported by ``import cmocean`` and must be imported explicitly with ``import cmocean.plots``.
 
 
 Capabilities
@@ -76,6 +79,7 @@ The colormaps are all available in ``cmocean.cm``. They can be accessed, and sim
    :include-source:
 
    import cmocean
+   import cmocean.plots
    import matplotlib.pyplot as plt
 
    fig = plt.figure(figsize=(8, 3))
@@ -124,6 +128,7 @@ Reversed versions of all colormaps are available by appending "_r" to the colorm
    :include-source:
 
    import cmocean
+   import cmocean.plots
    import matplotlib.pyplot as plt
 
    fig = plt.figure(figsize=(8, 3))
@@ -139,6 +144,7 @@ Inverted lightness versions of all colormaps are available by appending "_i" to 
    :include-source:
 
    import cmocean
+   import cmocean.plots
    import matplotlib.pyplot as plt
 
    fig = plt.figure(figsize=(8, 3))
@@ -397,6 +403,7 @@ The *gray* colormap is sequential from black to white, with uniform steps throug
    :include-source:
 
    import cmocean
+   import cmocean.plots
    import matplotlib.pyplot as plt
 
    fig = plt.figure(figsize=(8, 3))
