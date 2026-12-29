@@ -700,7 +700,7 @@ Why jet is a bad colormap, and how to choose better:
 * An excellent series on jet and choosing colormaps that will really teach you what you need to know, by `Matteo Niccoli <https://mycarta.wordpress.com/2012/05/29/the-rainbow-is-dead-long-live-the-rainbow-series-outline/>`_
 * Nice summary of arguments against jet by `Jake Vanderplas <https://jakevdp.github.io/blog/2014/10/16/how-bad-is-your-colormap/>`_
 * A good `summary <http://journals.ametsoc.org/doi/abs/10.1175/BAMS-D-13-00155.1>`_ in the Bulletin of the American Meteorological Society (BAMS) of visualization research and presentation of a tool for choosing good colormaps, aimed at atmospheric research but widely applicable.
-* This `tool <http://www.etre.com/tools/colourblindsimulator/>`_ will convert your (small file size) image to how it would look to someone with various kinds of color blindness so that you can make better decisions about the colors you use.
+* This `tool <https://colorblindtests.net/color-blindness-simulator>`_ will convert your image to how it would look to someone with various kinds of color blindness so that you can make better decisions about the colors you use.
 * `Documentation <http://matplotlib.org/users/colormaps.html>`_ from the matplotlib plotting package site for choosing colormaps.
 * Tips for choosing a good `scientific colormap <http://betterfigures.org/2015/06/23/picking-a-colour-scale-for-scientific-graphics/>`_
 * `The end of the rainbow <http://www.climate-lab-book.ac.uk/2014/end-of-the-rainbow/>`_, a plea to stop using jet.
